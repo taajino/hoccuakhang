@@ -1,0 +1,366 @@
+{
+  "v_duahau.jpg": {
+    "label_vi": "Quả dưa hấu",
+    "source_url": "https://images.unsplash.com/photo-1699291018189-8109712ea45d?auto=format&w=1200&q=85",
+    "orig_size": [
+      1200,
+      795
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_nho.jpg": {
+    "label_vi": "Chùm nho",
+    "source_url": "https://images.pexels.com/photos/23042/pexels-photo.jpg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      795
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_xoai.jpg": {
+    "label_vi": "Quả xoài",
+    "source_url": "https://images.pexels.com/photos/4687187/pexels-photo-4687187.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      1600
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_dau.jpg": {
+    "label_vi": "Quả dâu tây",
+    "source_url": "https://images.unsplash.com/photo-1684354638444-915f0dddb6ff?auto=format&w=1200&q=85",
+    "orig_size": [
+      1200,
+      800
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_dua.jpg": {
+    "label_vi": "Quả dứa",
+    "source_url": "https://images.pexels.com/photos/5946098/pexels-photo-5946098.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      1600
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_oi.jpg": {
+    "label_vi": "Quả ổi",
+    "source_url": "https://images.pexels.com/photos/5945797/pexels-photo-5945797.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      1636
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_thanhlong.jpg": {
+    "label_vi": "Quả thanh long",
+    "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Pitaya_cross_section_ed2.jpg/960px-Pitaya_cross_section_ed2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "orig_size": [
+      960,
+      784
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_carot.jpg": {
+    "label_vi": "Củ cà rốt",
+    "source_url": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&w=1200&q=85",
+    "orig_size": [
+      1200,
+      1800
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_cachua.jpg": {
+    "label_vi": "Quả cà chua",
+    "source_url": "https://images.unsplash.com/photo-1758487405872-8e179dfe703e?auto=format&w=1200&q=85",
+    "orig_size": [
+      1200,
+      675
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_bapngo.jpg": {
+    "label_vi": "Bắp ngô",
+    "source_url": "https://images.unsplash.com/photo-1676993842552-c0bb1c2ab2cc?auto=format&w=1200&q=85",
+    "orig_size": [
+      1200,
+      1800
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_khoaitay.jpg": {
+    "label_vi": "Củ khoai tây",
+    "source_url": "https://images.pexels.com/photos/35595249/pexels-photo-35595249/free-photo-of-close-up-of-fresh-white-potatoes.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      1600
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_bongcai.jpg": {
+    "label_vi": "Bông cải xanh",
+    "source_url": "https://images.pexels.com/photos/8538298/pexels-photo-8538298.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      1680
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_pho.jpg": {
+    "label_vi": "Bát phở",
+    "source_url": "https://images.pexels.com/photos/34683316/pexels-photo-34683316/free-photo-of-delicious-bowl-of-traditional-vietnamese-pho.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      800
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_banhbao.jpg": {
+    "label_vi": "Bánh bao",
+    "source_url": "https://images.unsplash.com/photo-1671522636176-b05c298f9963?auto=format&w=1200&q=85",
+    "orig_size": [
+      1200,
+      1500
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_banhkem.jpg": {
+    "label_vi": "Bánh sinh nhật",
+    "source_url": "https://images.unsplash.com/photo-1694043325785-d841a964257f?auto=format&w=1200&q=85",
+    "orig_size": [
+      1200,
+      1800
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_suachua.jpg": {
+    "label_vi": "Hũ sữa chua",
+    "source_url": "https://images.unsplash.com/photo-1612182062572-e29c5dfb5eb4?auto=format&w=1200&q=85",
+    "orig_size": [
+      1200,
+      1600
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_quabong.jpg": {
+    "label_vi": "Quả bóng",
+    "source_url": "https://images.unsplash.com/photo-1578686333280-dce89636dc21?auto=format&w=1200&q=85",
+    "orig_size": [
+      1200,
+      1673
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_gaubong.jpg": {
+    "label_vi": "Gấu bông",
+    "source_url": "https://images.pexels.com/photos/13045107/pexels-photo-13045107.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      798
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_xephinh.jpg": {
+    "label_vi": "Đồ chơi xếp hình",
+    "source_url": "https://images.unsplash.com/photo-1575364289437-fb1479d52732?auto=format&w=1200&q=85",
+    "orig_size": [
+      1200,
+      900
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_xedochoi.jpg": {
+    "label_vi": "Xe đồ chơi",
+    "source_url": "https://images.pexels.com/photos/14478051/pexels-photo-14478051.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      801
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_bongbay.jpg": {
+    "label_vi": "Quả bóng bay",
+    "source_url": "https://images.pexels.com/photos/11924869/pexels-photo-11924869.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      1800
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_butmau.jpg": {
+    "label_vi": "Bút sáp màu",
+    "source_url": "https://images.pexels.com/photos/284082/pexels-photo-284082.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      900
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_giayve.jpg": {
+    "label_vi": "Quyển vở",
+    "source_url": "https://images.pexels.com/photos/5797900/pexels-photo-5797900.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      1800
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_cau_truot.jpg": {
+    "label_vi": "Cầu trượt",
+    "source_url": "https://images.pexels.com/photos/35206773/pexels-photo-35206773/free-photo-of-colorful-playground-slide-in-quiet-park-setting.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      1800
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_xichdu.jpg": {
+    "label_vi": "Xích đu",
+    "source_url": "https://images.pexels.com/photos/28768925/pexels-photo-28768925/free-photo-of-children-playing-on-swing-in-sunny-park.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      1750
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_danpiano.jpg": {
+    "label_vi": "Đàn đồ chơi",
+    "source_url": "https://images.pexels.com/photos/10565724/pexels-photo-10565724.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      800
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  }
+}

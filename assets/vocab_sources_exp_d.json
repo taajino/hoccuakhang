@@ -1,0 +1,314 @@
+[
+  {
+    "file": "v_ngu.jpg",
+    "label": "Đi ngủ",
+    "source_url": "https://images.pexels.com/photos/14219543/pexels-photo-14219543.png?auto=compress&cs=tinysrgb&w=1000",
+    "original_size": [
+      1000,
+      667
+    ],
+    "output_size": [
+      360,
+      360
+    ]
+  },
+  {
+    "file": "v_chay.jpg",
+    "label": "Chạy bộ",
+    "source_url": "https://images.pexels.com/photos/35131344/pexels-photo-35131344.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "original_size": [
+      1000,
+      1502
+    ],
+    "output_size": [
+      360,
+      360
+    ]
+  },
+  {
+    "file": "v_nhay.jpg",
+    "label": "Nhảy lên",
+    "source_url": "https://images.unsplash.com/photo-1795541046611-eb04097a4dd3?auto=format&fit=crop&w=1000&q=85",
+    "original_size": [
+      1000,
+      1333
+    ],
+    "output_size": [
+      360,
+      360
+    ]
+  },
+  {
+    "file": "v_docsach.jpg",
+    "label": "Đọc sách",
+    "source_url": "https://images.pexels.com/photos/8364072/pexels-photo-8364072.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "original_size": [
+      1000,
+      667
+    ],
+    "output_size": [
+      360,
+      360
+    ]
+  },
+  {
+    "file": "v_boi.jpg",
+    "label": "Bơi lội",
+    "source_url": "https://images.pexels.com/photos/346776/pexels-photo-346776.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "original_size": [
+      1000,
+      667
+    ],
+    "output_size": [
+      360,
+      360
+    ]
+  },
+  {
+    "file": "v_votay.jpg",
+    "label": "Vỗ tay",
+    "source_url": "https://images.unsplash.com/photo-1706394597187-b4956b0c8f6c?auto=format&fit=crop&w=1000&q=85",
+    "original_size": [
+      1000,
+      1500
+    ],
+    "output_size": [
+      360,
+      360
+    ]
+  },
+  {
+    "file": "v_chao.jpg",
+    "label": "Vẫy tay chào",
+    "source_url": "https://images.pexels.com/photos/21369500/pexels-photo-21369500.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "original_size": [
+      1000,
+      1333
+    ],
+    "output_size": [
+      360,
+      360
+    ]
+  },
+  {
+    "file": "v_tuoicay.jpg",
+    "label": "Tưới cây",
+    "source_url": "https://images.unsplash.com/photo-1611735341450-74d61e660ad2?auto=format&fit=crop&w=1000&q=85",
+    "original_size": [
+      1000,
+      668
+    ],
+    "output_size": [
+      360,
+      360
+    ]
+  },
+  {
+    "file": "v_quetnha.jpg",
+    "label": "Quét nhà",
+    "source_url": "https://images.pexels.com/photos/4867978/pexels-photo-4867978.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "original_size": [
+      1000,
+      667
+    ],
+    "output_size": [
+      360,
+      360
+    ]
+  },
+  {
+    "file": "v_ngacnhien.jpg",
+    "label": "Ngạc nhiên",
+    "source_url": "https://images.pexels.com/photos/8621352/pexels-photo-8621352.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "original_size": [
+      1000,
+      667
+    ],
+    "output_size": [
+      360,
+      360
+    ]
+  },
+  {
+    "file": "v_ngai.jpg",
+    "label": "Ngại ngùng",
+    "source_url": "https://images.pexels.com/photos/5063324/pexels-photo-5063324.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "original_size": [
+      1000,
+      1500
+    ],
+    "output_size": [
+      360,
+      360
+    ]
+  },
+  {
+    "file": "v_tuhao.jpg",
+    "label": "Tự hào",
+    "source_url": "https://images.pexels.com/photos/28872506/pexels-photo-28872506.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "original_size": [
+      1000,
+      667
+    ],
+    "output_size": [
+      360,
+      360
+    ]
+  },
+  {
+    "file": "v_binhtinh.jpg",
+    "label": "Bình tĩnh",
+    "source_url": "https://images.pexels.com/photos/5063290/pexels-photo-5063290.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "original_size": [
+      1000,
+      667
+    ],
+    "output_size": [
+      360,
+      360
+    ]
+  },
+  {
+    "file": "v_yeuthuong.jpg",
+    "label": "Yêu thương",
+    "source_url": "https://images.pexels.com/photos/27788181/pexels-photo-27788181.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "original_size": [
+      1000,
+      1500
+    ],
+    "output_size": [
+      360,
+      360
+    ]
+  },
+  {
+    "file": "v_mattroi.jpg",
+    "label": "Mặt trời",
+    "source_url": "https://images.unsplash.com/photo-1788929500825-93ed1660948a?auto=format&fit=crop&w=1000&q=85",
+    "original_size": [
+      1000,
+      527
+    ],
+    "output_size": [
+      360,
+      360
+    ]
+  },
+  {
+    "file": "v_mattrang.jpg",
+    "label": "Mặt trăng",
+    "source_url": "https://images.pexels.com/photos/6569179/pexels-photo-6569179.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "original_size": [
+      1000,
+      574
+    ],
+    "output_size": [
+      360,
+      360
+    ]
+  },
+  {
+    "file": "v_dam_may.jpg",
+    "label": "Đám mây",
+    "source_url": "https://images.pexels.com/photos/37558159/pexels-photo-37558159/free-photo-of-fluffy-white-cloud-in-clear-blue-sky.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "original_size": [
+      1000,
+      667
+    ],
+    "output_size": [
+      360,
+      360
+    ]
+  },
+  {
+    "file": "v_conmua.jpg",
+    "label": "Cơn mưa",
+    "source_url": "https://images.pexels.com/photos/33836489/pexels-photo-33836489.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "original_size": [
+      1000,
+      1500
+    ],
+    "output_size": [
+      360,
+      360
+    ]
+  },
+  {
+    "file": "v_cauvong.jpg",
+    "label": "Cầu vồng",
+    "source_url": "https://images.pexels.com/photos/12015089/pexels-photo-12015089.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "original_size": [
+      1000,
+      667
+    ],
+    "output_size": [
+      360,
+      360
+    ]
+  },
+  {
+    "file": "v_cayxanh.jpg",
+    "label": "Cây xanh",
+    "source_url": "https://images.pexels.com/photos/32446688/pexels-photo-32446688.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "original_size": [
+      1000,
+      600
+    ],
+    "output_size": [
+      360,
+      360
+    ]
+  },
+  {
+    "file": "v_bonghoa.jpg",
+    "label": "Bông hoa",
+    "source_url": "https://images.pexels.com/photos/34537615/pexels-photo-34537615/free-photo-of-vibrant-sunflower-in-full-bloom-close-up.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "original_size": [
+      1000,
+      598
+    ],
+    "output_size": [
+      360,
+      360
+    ]
+  },
+  {
+    "file": "v_chiecla.jpg",
+    "label": "Chiếc lá",
+    "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Ocimum_Basilicum_leaf_lighted_by_the_left.jpg/1280px-Ocimum_Basilicum_leaf_lighted_by_the_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_size": [
+      1280,
+      1294
+    ],
+    "output_size": [
+      360,
+      360
+    ]
+  },
+  {
+    "file": "v_bien.jpg",
+    "label": "Bãi biển",
+    "source_url": "https://images.pexels.com/photos/39358610/pexels-photo-39358610/free-photo-of-scenic-tropical-beach-with-clear-blue-sky.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "original_size": [
+      1000,
+      1802
+    ],
+    "output_size": [
+      360,
+      360
+    ]
+  },
+  {
+    "file": "v_ngonnui.jpg",
+    "label": "Ngọn núi",
+    "source_url": "https://images.pexels.com/photos/32888638/pexels-photo-32888638/free-photo-of-stunning-mountain-landscape-with-green-peaks.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "original_size": [
+      1000,
+      1333
+    ],
+    "output_size": [
+      360,
+      360
+    ]
+  }
+]

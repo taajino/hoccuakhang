@@ -1,0 +1,236 @@
+{
+  "v_bo.jpg": {
+    "label": "Con bò",
+    "url": "https://images.pexels.com/photos/18302421/pexels-photo-18302421.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      665
+    ],
+    "crop_mode": "center"
+  },
+  "v_lon.jpg": {
+    "label": "Con lợn",
+    "url": "https://images.pexels.com/photos/18773839/pexels-photo-18773839.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      667
+    ],
+    "crop_mode": "center"
+  },
+  "v_trau.jpg": {
+    "label": "Con trâu",
+    "url": "https://images.pexels.com/photos/39632079/pexels-photo-39632079.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      667
+    ],
+    "crop_mode": "center"
+  },
+  "v_ngua.jpg": {
+    "label": "Con ngựa",
+    "url": "https://images.pexels.com/photos/635499/pexels-photo-635499.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      563
+    ],
+    "crop_mode": "center"
+  },
+  "v_cuu.jpg": {
+    "label": "Con cừu",
+    "url": "https://images.pexels.com/photos/24740507/pexels-photo-24740507.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      667
+    ],
+    "crop_mode": "center"
+  },
+  "v_khi.jpg": {
+    "label": "Con khỉ",
+    "url": "https://images.pexels.com/photos/17916742/pexels-photo-17916742.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      1250
+    ],
+    "crop_mode": "top"
+  },
+  "v_sutu.jpg": {
+    "label": "Con sư tử",
+    "url": "https://images.pexels.com/photos/39420107/pexels-photo-39420107.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      750
+    ],
+    "crop_mode": "top"
+  },
+  "v_ho.jpg": {
+    "label": "Con hổ",
+    "url": "https://images.pexels.com/photos/16878225/pexels-photo-16878225.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      667
+    ],
+    "crop_mode": "center"
+  },
+  "v_huoucaoco.jpg": {
+    "label": "Hươu cao cổ",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Giraffe_and_blue_sky_%2814151729843%29.jpg/960px-Giraffe_and_blue_sky_%2814151729843%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "orig_size": [
+      960,
+      640
+    ],
+    "crop_mode": "top"
+  },
+  "v_gautruc.jpg": {
+    "label": "Gấu trúc",
+    "url": "https://images.pexels.com/photos/30415540/pexels-photo-30415540.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      667
+    ],
+    "crop_mode": "center"
+  },
+  "v_chim.jpg": {
+    "label": "Con chim",
+    "url": "https://images.pexels.com/photos/38860811/pexels-photo-38860811.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      667
+    ],
+    "crop_mode": "center"
+  },
+  "v_buom.jpg": {
+    "label": "Con bướm",
+    "url": "https://images.pexels.com/photos/14965075/pexels-photo-14965075.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      1778
+    ],
+    "crop_mode": "center"
+  },
+  "v_ong.jpg": {
+    "label": "Con ong",
+    "url": "https://images.pexels.com/photos/40631914/pexels-photo-40631914.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      667
+    ],
+    "crop_mode": "center"
+  },
+  "v_rua.jpg": {
+    "label": "Con rùa",
+    "url": "https://images.pexels.com/photos/30751513/pexels-photo-30751513.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      667
+    ],
+    "crop_mode": "center"
+  },
+  "v_ech.jpg": {
+    "label": "Con ếch",
+    "url": "https://images.pexels.com/photos/28915867/pexels-photo-28915867.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      667
+    ],
+    "crop_mode": "center"
+  },
+  "v_caheo.jpg": {
+    "label": "Cá heo",
+    "url": "https://images.pexels.com/photos/41239409/pexels-photo-41239409.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      608
+    ],
+    "crop_mode": "center"
+  },
+  "v_xetai.jpg": {
+    "label": "Xe tải",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Isuzu_Elf_NPR_Dropside_Cargo_Truck_2019.jpg/960px-Isuzu_Elf_NPR_Dropside_Cargo_Truck_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "orig_size": [
+      960,
+      720
+    ],
+    "crop_mode": "center"
+  },
+  "v_cuuhoa.jpg": {
+    "label": "Xe cứu hỏa",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Hong_Kong_Fire-_Scania_124G_Turntable_Ladder_Engine.jpg/960px-Hong_Kong_Fire-_Scania_124G_Turntable_Ladder_Engine.jpg",
+    "orig_size": [
+      960,
+      1478
+    ],
+    "crop_mode": "center"
+  },
+  "v_cuuthuong.jpg": {
+    "label": "Xe cứu thương",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Krankentransportwagen_in_Passau.JPG/1280px-Krankentransportwagen_in_Passau.JPG",
+    "orig_size": [
+      1280,
+      922
+    ],
+    "crop_mode": "center"
+  },
+  "v_xecanhsat.jpg": {
+    "label": "Xe cảnh sát",
+    "url": "https://images.pexels.com/photos/23483819/pexels-photo-23483819.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      1500
+    ],
+    "crop_mode": "center"
+  },
+  "v_xemuc.jpg": {
+    "label": "Xe máy xúc",
+    "url": "https://images.pexels.com/photos/36287190/pexels-photo-36287190.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      667
+    ],
+    "crop_mode": "center"
+  },
+  "v_tructhang.jpg": {
+    "label": "Trực thăng",
+    "url": "https://images.pexels.com/photos/38665415/pexels-photo-38665415.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      666
+    ],
+    "crop_mode": "center"
+  },
+  "v_thuyen.jpg": {
+    "label": "Thuyền buồm",
+    "url": "https://images.pexels.com/photos/26664506/pexels-photo-26664506.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      1500
+    ],
+    "crop_mode": "center"
+  },
+  "v_tauthuy.jpg": {
+    "label": "Tàu thủy",
+    "url": "https://images.pexels.com/photos/39513709/pexels-photo-39513709.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      667
+    ],
+    "crop_mode": "center"
+  },
+  "v_taxi.jpg": {
+    "label": "Xe taxi",
+    "url": "https://images.pexels.com/photos/30665026/pexels-photo-30665026.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      1500
+    ],
+    "crop_mode": "center"
+  },
+  "v_xichlo.jpg": {
+    "label": "Xe xích lô",
+    "url": "https://www.grandmercurehanoi.com/wp-content/uploads/sites/283/2024/08/706dde83-79b8-4447-ab82-d61f044e70c7-1.jpg",
+    "orig_size": [
+      1798,
+      1200
+    ],
+    "crop_mode": "center"
+  }
+}

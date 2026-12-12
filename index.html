@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>Góc Học Vui Của Khang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell" id="appShell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="brand-btn" id="btnHome" aria-label="Về trang chủ">
+          <span class="brand-avatar" aria-hidden="true">🌈</span>
+          <div class="brand-text">
+            <span class="brand-title">Góc Học Của <span data-child-name>Khang</span></span>
+            <span class="brand-sub">Sắc màu · Giọng Huyền · 5W</span>
+          </div>
+        </button>
+      </div>
+
+      <nav class="top-nav" id="topNav" aria-label="Chọn góc học">
+        <button class="nav-pill nav-home active" data-view="home">
+          <span class="nav-ico">🏠</span><span>Trang chủ</span>
+        </button>
+        <button class="nav-pill nav-sentence" data-view="sentence">
+          <span class="nav-ico">💬</span><span>Nói câu</span>
+        </button>
+        <button class="nav-pill nav-vocab" data-view="vocab">
+          <span class="nav-ico">🖼️</span><span>Từ &amp; Truyện</span>
+        </button>
+        <button class="nav-pill nav-jobs" data-view="jobs5w">
+          <span class="nav-ico">👩‍⚕️</span><span>Nghề 5W</span>
+        </button>
+        <button class="nav-pill nav-selfcare" data-view="selfcare">
+          <span class="nav-ico">🥣</span><span>Ăn &amp; Tự lập</span>
+        </button>
+        <button class="nav-pill nav-calm" data-view="calm">
+          <span class="nav-ico">💛</span><span>Hạ nhiệt</span>
+        </button>
+        <button class="nav-pill nav-move" data-view="movement">
+          <span class="nav-ico">🏃</span><span>Vận động</span>
+        </button>
+      </nav>
+
+      <div class="topbar-right">
+        <button class="star-badge" id="btnStarSummary" title="Xem số sao của Khang">
+          <span class="star-icon">⭐</span>
+          <span class="star-count" id="starCount">0</span>
+        </button>
+        <button class="parent-hold-btn" id="btnParentHold" title="Nhấn giữ 2 giây để mở Góc Phụ Huynh">
+          <span class="hold-progress" id="holdProgress"></span>
+          <span class="hold-label">🔒 Phụ huynh</span>
+        </button>
+        <button class="topbar-toggle" id="btnTopbarHide" title="Thu menu lại" aria-label="Thu menu lại">🔼</button>
+      </div>
+    </header>
+    <button class="topbar-toggle topbar-show" id="btnTopbarShow" title="Mở menu" aria-label="Mở menu">🔽 Menu</button>
+
+    <!-- Main Content Container -->
+    <main class="main-stage" id="mainStage"></main>
+
+    <!-- Gentle Toast Feedback -->
+    <div class="toast-banner" id="toastBanner" role="status" aria-live="polite"></div>
+
+    <!-- Gentle Celebration Overlay -->
+    <div class="celebration-modal" id="celebrationModal" aria-hidden="true">
+      <div class="celebration-card">
+        <div class="celebration-emoji" id="celebrationEmoji">🌟</div>
+        <h2 class="celebration-title" id="celebrationTitle">Khang giỏi quá!</h2>
+        <p class="celebration-desc" id="celebrationDesc">Con vừa nhận thêm 1 ngôi sao nhỏ.</p>
+        <button class="btn-primary btn-lg" id="btnCloseCelebration">Tiếp tục nào</button>
+      </div>
+    </div>
+
+    <!-- Parent Drawer / Modal -->
+    <div class="modal-backdrop" id="parentModal" aria-hidden="true">
+      <div class="parent-panel" role="dialog" aria-labelledby="parentPanelTitle">
+        <div class="parent-header">
+          <div>
+            <h2 id="parentPanelTitle">Góc Phụ Huynh &amp; Cá Nhân Hóa</h2>
+            <p class="muted">Giọng đọc VieNeu-TTS (Ngọc Huyền), thêm ảnh thật của bé, ghi âm và xem tiến bộ.</p>
+          </div>
+          <button class="btn-icon-close" id="btnCloseParent" aria-label="Đóng">✕</button>
+        </div>
+        <div class="parent-tabs" id="parentTabs">
+          <button class="ptab active" data-ptab="settings">🎙️ Giọng Huyền &amp; Cài đặt</button>
+          <button class="ptab" data-ptab="custom-cards">📷 Thêm thẻ ảnh thật</button>
+          <button class="ptab" data-ptab="progress">📊 Nhật ký tiến bộ</button>
+          <button class="ptab" data-ptab="backup">💾 Sao lưu dữ liệu</button>
+        </div>
+        <div class="parent-body" id="parentBody"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/audio_manifest.js"></script>
+  <script src="js/speech.js"></script>
+  <script src="js/illustrations.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,338 @@
+{
+  "v_choi.jpg": {
+    "label_vi": "Cái chổi",
+    "source_url": "https://images.pexels.com/photos/15213501/pexels-photo-15213501/free-photo-of-broom-by-the-wall.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      1333
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_noicom.jpg": {
+    "label_vi": "Nồi cơm điện",
+    "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Panasonic_RICE_COOKER_SR-L15H8.jpg/960px-Panasonic_RICE_COOKER_SR-L15H8.jpg",
+    "orig_size": [
+      960,
+      991
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_caichao.jpg": {
+    "label_vi": "Cái chảo",
+    "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Diamond_surface_nonstick_frying_pan.jpg/960px-Diamond_surface_nonstick_frying_pan.jpg",
+    "orig_size": [
+      960,
+      960
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_amnuoc.jpg": {
+    "label_vi": "Ấm đun nước",
+    "source_url": "https://images.pexels.com/photos/10965752/pexels-photo-10965752.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      667
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_binhnuoc.jpg": {
+    "label_vi": "Bình nước",
+    "source_url": "https://images.pexels.com/photos/37704381/pexels-photo-37704381.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      1500
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_maygiat.jpg": {
+    "label_vi": "Máy giặt",
+    "source_url": "https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&w=1000&q=85",
+    "orig_size": [
+      1000,
+      667
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_dieuhoa.jpg": {
+    "label_vi": "Máy điều hòa",
+    "source_url": "https://images.pexels.com/photos/38788452/pexels-photo-38788452/free-photo-of-wall-mounted-air-conditioner-in-modern-interior.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      667
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_dienthoai.jpg": {
+    "label_vi": "Điện thoại",
+    "source_url": "https://images.unsplash.com/photo-1622799622659-25906a2cf2d2?auto=format&fit=crop&w=1000&q=85",
+    "orig_size": [
+      1000,
+      562
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_maytinh.jpg": {
+    "label_vi": "Máy tính",
+    "source_url": "https://images.pexels.com/photos/25636747/pexels-photo-25636747/free-photo-of-laptop-on-a-wooden-desk.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      667
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_thungrac.jpg": {
+    "label_vi": "Thùng rác",
+    "source_url": "https://www.itouchless.com/cdn/shop/products/PD13RSY_1.jpg?v=1671663913&width=1200",
+    "orig_size": [
+      1200,
+      1200
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_kemdanhrang.jpg": {
+    "label_vi": "Kem đánh răng",
+    "source_url": "https://images.pexels.com/photos/7622547/pexels-photo-7622547.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      1500
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_daugoi_dau.jpg": {
+    "label_vi": "Chai dầu gội",
+    "source_url": "https://images.pexels.com/photos/8217403/pexels-photo-8217403.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      1500
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_boncau.jpg": {
+    "label_vi": "Bồn cầu",
+    "source_url": "https://images.unsplash.com/photo-1569597967185-cd6120712154?auto=format&fit=crop&w=1000&q=85",
+    "orig_size": [
+      1000,
+      750
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_voinuoc.jpg": {
+    "label_vi": "Vòi nước",
+    "source_url": "https://images.unsplash.com/photo-1676210134277-80e4e1ba49fe?auto=format&fit=crop&w=1000&q=85",
+    "orig_size": [
+      1000,
+      750
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_guong.jpg": {
+    "label_vi": "Cái gương",
+    "source_url": "https://images.pexels.com/photos/19916742/pexels-photo-19916742/free-photo-of-mirror-in-a-bathroom.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      665
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_banla.jpg": {
+    "label_vi": "Bàn là",
+    "source_url": "https://images.unsplash.com/photo-1489274495757-95c7c837b101?auto=format&fit=crop&w=1000&q=85",
+    "orig_size": [
+      1000,
+      1400
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_tudungdo.jpg": {
+    "label_vi": "Tủ quần áo",
+    "source_url": "https://images.pexels.com/photos/5705478/pexels-photo-5705478.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      649
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_giay_an.jpg": {
+    "label_vi": "Hộp khăn giấy",
+    "source_url": "https://images.pexels.com/photos/2292081/pexels-photo-2292081.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      667
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_butchi.jpg": {
+    "label_vi": "Bút chì",
+    "source_url": "https://images.pexels.com/photos/4519860/pexels-photo-4519860.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      667
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_cuctay.jpg": {
+    "label_vi": "Cục tẩy",
+    "source_url": "https://images.pexels.com/photos/5705997/pexels-photo-5705997.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      1500
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_mubaohiem.jpg": {
+    "label_vi": "Mũ bảo hiểm",
+    "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Open-face_helmet_kallerna.JPG/960px-Open-face_helmet_kallerna.JPG",
+    "orig_size": [
+      960,
+      782
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_khautrang.jpg": {
+    "label_vi": "Khẩu trang",
+    "source_url": "https://images.pexels.com/photos/3786153/pexels-photo-3786153.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      1500
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_onghut.jpg": {
+    "label_vi": "Ống hút",
+    "source_url": "https://images.pexels.com/photos/40591318/pexels-photo-40591318.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      1498
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_caidua.jpg": {
+    "label_vi": "Đôi đũa",
+    "source_url": "https://images.unsplash.com/photo-1544621678-f17b5b909559?auto=format&fit=crop&w=1000&q=85",
+    "orig_size": [
+      1000,
+      668
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  }
+}

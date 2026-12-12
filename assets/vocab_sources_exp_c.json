@@ -1,0 +1,367 @@
+[
+  {
+    "file": "v_coc.jpg",
+    "label": "Cai coc",
+    "source_url": "https://images.unsplash.com/photo-1555447014-7ead71574544?fm=jpg&q=80&w=1200&auto=format&fit=crop",
+    "orig_size": [
+      1200,
+      1600
+    ],
+    "final_size": [
+      360,
+      360
+    ],
+    "anchor_y": 0.5
+  },
+  {
+    "file": "v_ban.jpg",
+    "label": "Cai ban",
+    "source_url": "https://images.unsplash.com/photo-1672678437993-8e14a6ccd38e?fm=jpg&q=80&w=1200&auto=format&fit=crop",
+    "orig_size": [
+      1200,
+      1800
+    ],
+    "final_size": [
+      360,
+      360
+    ],
+    "anchor_y": 0.55
+  },
+  {
+    "file": "v_goi.jpg",
+    "label": "Cai goi",
+    "source_url": "https://images.pexels.com/photos/11036444/pexels-photo-11036444.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      675
+    ],
+    "final_size": [
+      360,
+      360
+    ],
+    "anchor_y": 0.5
+  },
+  {
+    "file": "v_chanbong.jpg",
+    "label": "Cai chan",
+    "source_url": "https://images.pexels.com/photos/14641424/pexels-photo-14641424.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      1800
+    ],
+    "final_size": [
+      360,
+      360
+    ],
+    "anchor_y": 0.5
+  },
+  {
+    "file": "v_dongho.jpg",
+    "label": "Dong ho",
+    "source_url": "https://images.unsplash.com/photo-1495364141860-b0d03eccd065?fm=jpg&q=80&w=1200&auto=format&fit=crop",
+    "orig_size": [
+      1200,
+      795
+    ],
+    "final_size": [
+      360,
+      360
+    ],
+    "anchor_y": 0.45
+  },
+  {
+    "file": "v_den.jpg",
+    "label": "Den ban",
+    "source_url": "https://images.pexels.com/photos/19354373/pexels-photo-19354373/free-photo-of-books-lamp-and-laptop-on-desk.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      1800
+    ],
+    "final_size": [
+      360,
+      360
+    ],
+    "anchor_y": 0.4
+  },
+  {
+    "file": "v_quat.jpg",
+    "label": "Cai quat",
+    "source_url": "https://images.pexels.com/photos/28054343/pexels-photo-28054343/free-photo-of-a-blue-fan-on-a-rug-in-a-room.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      1800
+    ],
+    "final_size": [
+      360,
+      360
+    ],
+    "anchor_y": 0.45
+  },
+  {
+    "file": "v_tivi.jpg",
+    "label": "Ti vi",
+    "source_url": "https://images.pexels.com/photos/1827054/pexels-photo-1827054.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      800
+    ],
+    "final_size": [
+      360,
+      360
+    ],
+    "anchor_y": 0.45
+  },
+  {
+    "file": "v_tulanh.jpg",
+    "label": "Tu lanh",
+    "source_url": "https://images.pexels.com/photos/6996088/pexels-photo-6996088.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      1797
+    ],
+    "final_size": [
+      360,
+      360
+    ],
+    "anchor_y": 0.45
+  },
+  {
+    "file": "v_o.jpg",
+    "label": "Cai o",
+    "source_url": "https://images.pexels.com/photos/10460173/pexels-photo-10460173.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      2133
+    ],
+    "final_size": [
+      360,
+      360
+    ],
+    "anchor_y": 0.25
+  },
+  {
+    "file": "v_luoc.jpg",
+    "label": "Cai luoc",
+    "source_url": "https://images.pexels.com/videos/7876681/pexels-photo-7876681.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      2276
+    ],
+    "final_size": [
+      360,
+      360
+    ],
+    "anchor_y": 0.5
+  },
+  {
+    "file": "v_xaphong.jpg",
+    "label": "Xa phong",
+    "source_url": "https://images.pexels.com/photos/7814647/pexels-photo-7814647.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      801
+    ],
+    "final_size": [
+      360,
+      360
+    ],
+    "anchor_y": 0.5
+  },
+  {
+    "file": "v_keo.jpg",
+    "label": "Cai keo",
+    "source_url": "https://images.unsplash.com/photo-1785508279029-561060595880?fm=jpg&q=80&w=1200&auto=format&fit=crop",
+    "orig_size": [
+      1200,
+      1556
+    ],
+    "final_size": [
+      360,
+      360
+    ],
+    "anchor_y": 0.5
+  },
+  {
+    "file": "v_chiakhoa.jpg",
+    "label": "Chia khoa",
+    "source_url": "https://images.unsplash.com/photo-1575908539614-ff89490f4a78?fm=jpg&q=80&w=1200&auto=format&fit=crop",
+    "orig_size": [
+      1200,
+      950
+    ],
+    "final_size": [
+      360,
+      360
+    ],
+    "anchor_y": 0.5
+  },
+  {
+    "file": "v_aokhoac.jpg",
+    "label": "Ao khoac",
+    "source_url": "https://images.pexels.com/photos/744790/pexels-photo-744790.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      1798
+    ],
+    "final_size": [
+      360,
+      360
+    ],
+    "anchor_y": 0.2
+  },
+  {
+    "file": "v_dep.jpg",
+    "label": "Doi dep",
+    "source_url": "https://images.pexels.com/photos/35903658/pexels-photo-35903658/free-photo-of-vibrant-floral-kids-sandals-on-display.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      1200
+    ],
+    "final_size": [
+      360,
+      360
+    ],
+    "anchor_y": 0.55
+  },
+  {
+    "file": "v_kinh.jpg",
+    "label": "Kinh mat",
+    "source_url": "https://images.pexels.com/photos/147641/pexels-photo-147641.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      800
+    ],
+    "final_size": [
+      360,
+      360
+    ],
+    "anchor_y": 0.5
+  },
+  {
+    "file": "v_gangtay.jpg",
+    "label": "Gang tay",
+    "source_url": "https://www.mexicaliblues.com/cdn/shop/files/wharfside-cable-knit-wool-mittens-mist-5_6435e60f-89b5-49d0-a4df-05010fb3287d.jpg?v=1794336680&width=1400",
+    "orig_size": [
+      1333,
+      2000
+    ],
+    "final_size": [
+      360,
+      360
+    ],
+    "anchor_y": 0.5
+  },
+  {
+    "file": "v_khanquang.jpg",
+    "label": "Khan quang",
+    "source_url": "https://www.toftuk.com/ProductImages/catalogue1/solva_scarf_knitting_pattern_toft.jpg",
+    "orig_size": [
+      800,
+      1024
+    ],
+    "final_size": [
+      360,
+      360
+    ],
+    "anchor_y": 0.35
+  },
+  {
+    "file": "v_aomua.jpg",
+    "label": "Ao mua",
+    "source_url": "https://images.pexels.com/photos/8984301/pexels-photo-8984301.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      800
+    ],
+    "final_size": [
+      360,
+      360
+    ],
+    "anchor_y": 0.2
+  },
+  {
+    "file": "v_vay.jpg",
+    "label": "Cai vay",
+    "source_url": "https://images.pexels.com/photos/34254189/pexels-photo-34254189/free-photo-of-vibrant-portrait-of-a-child-in-colorful-dress-outdoors.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      1800
+    ],
+    "final_size": [
+      360,
+      360
+    ],
+    "anchor_y": 0.25
+  },
+  {
+    "file": "v_mui.jpg",
+    "label": "Cai mui",
+    "source_url": "https://images.pexels.com/photos/6980420/pexels-photo-6980420.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      1600
+    ],
+    "final_size": [
+      360,
+      360
+    ],
+    "anchor_y": 0.25
+  },
+  {
+    "file": "v_rang.jpg",
+    "label": "Ham rang",
+    "source_url": "https://images.pexels.com/photos/2888322/pexels-photo-2888322.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      800
+    ],
+    "final_size": [
+      360,
+      360
+    ],
+    "anchor_x": 0.08,
+    "anchor_y": 0.5
+  },
+  {
+    "file": "v_toc.jpg",
+    "label": "Mai toc",
+    "source_url": "https://images.pexels.com/photos/17573019/pexels-photo-17573019/free-photo-of-girl-with-long-black-hair.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      1800
+    ],
+    "final_size": [
+      360,
+      360
+    ],
+    "anchor_y": 0.15
+  },
+  {
+    "file": "v_daugoi.jpg",
+    "label": "Dau goi",
+    "source_url": "https://images.pexels.com/photos/27659177/pexels-photo-27659177/free-photo-of-a-baby-sitting-on-the-floor-with-a-white-background.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "orig_size": [
+      1200,
+      1800
+    ],
+    "final_size": [
+      360,
+      360
+    ],
+    "anchor_y": 0.65
+  },
+  {
+    "file": "v_bung.jpg",
+    "label": "Cai bung",
+    "source_url": "https://i.pinimg.com/736x/16/08/0d/16080df9e93a014c41a4a3cc28429c06.jpg",
+    "orig_size": [
+      564,
+      847
+    ],
+    "final_size": [
+      360,
+      360
+    ],
+    "anchor_y": 0.25
+  }
+]

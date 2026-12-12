@@ -1,0 +1,338 @@
+{
+  "v_caidia.jpg": {
+    "label_vi": "Cái đĩa",
+    "source_url": "https://images.pexels.com/photos/12310576/pexels-photo-12310576.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      667
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_caimuoi.jpg": {
+    "label_vi": "Cái muôi",
+    "source_url": "https://images.unsplash.com/photo-1673078427653-a33621ca1541?auto=format&fit=crop&w=1000&q=85",
+    "orig_size": [
+      1000,
+      666
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_cairo.jpg": {
+    "label_vi": "Cái rổ",
+    "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Yellow_plastic_colander_2017_-_C.jpg/960px-Yellow_plastic_colander_2017_-_C.jpg",
+    "orig_size": [
+      960,
+      720
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_caithot.jpg": {
+    "label_vi": "Cái thớt",
+    "source_url": "https://images.unsplash.com/photo-1617695615794-a5abcece0f48?auto=format&fit=crop&w=1000&q=85",
+    "orig_size": [
+      1000,
+      667
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_hopcom.jpg": {
+    "label_vi": "Hộp đựng cơm",
+    "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Plastic_Bento_Box_-_01.jpg/1280px-Plastic_Bento_Box_-_01.jpg",
+    "orig_size": [
+      1280,
+      854
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_khantam.jpg": {
+    "label_vi": "Khăn tắm",
+    "source_url": "https://images.pexels.com/photos/4404976/pexels-photo-4404976.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      667
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_chauruamat.jpg": {
+    "label_vi": "Bồn rửa mặt",
+    "source_url": "https://images.unsplash.com/photo-1795778005427-d607152fa2f0?auto=format&fit=crop&w=1000&q=85",
+    "orig_size": [
+      1000,
+      667
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_nhietke.jpg": {
+    "label_vi": "Nhiệt kế",
+    "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/2023_Elektroniczny_termometr_lekarski.jpg/960px-2023_Elektroniczny_termometr_lekarski.jpg",
+    "orig_size": [
+      960,
+      546
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_bangcanhan.jpg": {
+    "label_vi": "Băng dán vết thương",
+    "source_url": "https://images.pexels.com/photos/7722865/pexels-photo-7722865.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      667
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_denpin.jpg": {
+    "label_vi": "Đèn pin",
+    "source_url": "https://images.pexels.com/photos/8689406/pexels-photo-8689406.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      726
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_bongden.jpg": {
+    "label_vi": "Bóng đèn",
+    "source_url": "https://images.pexels.com/photos/3946168/pexels-photo-3946168.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      666
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_mocao.jpg": {
+    "label_vi": "Móc treo áo",
+    "source_url": "https://images.unsplash.com/photo-1519220279207-fddf068f2141?auto=format&fit=crop&w=1000&q=85",
+    "orig_size": [
+      1000,
+      1496
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_thamlauchan.jpg": {
+    "label_vi": "Thảm lau chân",
+    "source_url": "https://images.pexels.com/photos/34667257/pexels-photo-34667257/free-photo-of-elegant-bathroom-decor-with-natural-elements.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      1500
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_tugiay.jpg": {
+    "label_vi": "Kệ để giày dép",
+    "source_url": "https://images.pexels.com/photos/35549708/pexels-photo-35549708/free-photo-of-vintage-wooden-shoe-rack-with-varied-footwear.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      667
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_giasach.jpg": {
+    "label_vi": "Kệ sách",
+    "source_url": "https://images.pexels.com/photos/37447586/pexels-photo-37447586/free-photo-of-colorful-book-shelf-in-modern-bookstore-interior.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      667
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_banhoc.jpg": {
+    "label_vi": "Bàn học của bé",
+    "source_url": "https://images.pexels.com/photos/34938226/pexels-photo-34938226/free-photo-of-cozy-child-s-study-corner-with-desk-and-decor.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      1500
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_hopbut.jpg": {
+    "label_vi": "Hộp đựng bút",
+    "source_url": "https://images.pexels.com/photos/8099471/pexels-photo-8099471.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      1500
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_thuocke.jpg": {
+    "label_vi": "Thước kẻ",
+    "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/20-cm-Holzlineal_PGH_Seiffener_Volkskunst_diagonal_2021.jpg/960px-20-cm-Holzlineal_PGH_Seiffener_Volkskunst_diagonal_2021.jpg",
+    "orig_size": [
+      960,
+      638
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_cuaso.jpg": {
+    "label_vi": "Cửa sổ",
+    "source_url": "https://images.pexels.com/photos/33679319/pexels-photo-33679319.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      1333
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_canhcua.jpg": {
+    "label_vi": "Cánh cửa",
+    "source_url": "https://images.unsplash.com/photo-1561111283-8eff0e921cf6?auto=format&fit=crop&w=1000&q=85",
+    "orig_size": [
+      1000,
+      1333
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_cauthang.jpg": {
+    "label_vi": "Cầu thang",
+    "source_url": "https://images.pexels.com/photos/17893370/pexels-photo-17893370/free-photo-of-wooden-rustic-home-staircase.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "orig_size": [
+      1000,
+      1500
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_chaucay.jpg": {
+    "label_vi": "Chậu cây",
+    "source_url": "https://images.unsplash.com/photo-1775728601622-9068ca103cc3?auto=format&fit=crop&w=1000&q=85",
+    "orig_size": [
+      1000,
+      695
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_binhtuoicay.jpg": {
+    "label_vi": "Bình tưới cây",
+    "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Colorful_watering_can_on_stone_edge_near_flowering_plants_in_a_sunny_garden_setting.jpg/1280px-Colorful_watering_can_on_stone_edge_near_flowering_plants_in_a_sunny_garden_setting.jpg",
+    "orig_size": [
+      1280,
+      854
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  },
+  "v_trong.jpg": {
+    "label_vi": "Cái trống đồ chơi",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Kids_Drum_28122011.jpg",
+    "orig_size": [
+      1280,
+      854
+    ],
+    "output_size": [
+      360,
+      360
+    ],
+    "format": "JPEG",
+    "quality": 85
+  }
+}
