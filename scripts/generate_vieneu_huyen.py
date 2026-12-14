@@ -33,6 +33,7 @@ def extract_phrases_prioritized() -> list[str]:
     node_code = r"""
     global.window = {};
     require(process.argv[1]);
+    require(process.argv[2]);
     const D = window.AppData;
     const list = [];
     const seen = new Set();
@@ -153,10 +154,13 @@ def extract_phrases_prioritized() -> list[str]:
     }
     add('Hết giờ chặng này rồi! Khang tập giỏi lắm, mình chuyển sang chặng tiếp theo nhé!');
 
+    // 9. Bài của cô (đếm số, màu sắc, trong/ngoài, lấy 2 món, con vật, gia đình)
+    window.AppLessonData.phrases().forEach(add);
+
     console.log(JSON.stringify(list));
     """
     res = subprocess.run(
-        ["node", "-e", node_code, DATA_JS],
+        ["node", "-e", node_code, DATA_JS, os.path.join(ROOT, "js", "lessons.js")],
         capture_output=True,
         text=True,
         encoding="utf-8",

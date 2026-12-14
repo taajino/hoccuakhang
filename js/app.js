@@ -293,6 +293,7 @@
     else if (ui.view === 'selfcare') stage.innerHTML = renderSelfcareView();
     else if (ui.view === 'calm') stage.innerHTML = renderCalmView();
     else if (ui.view === 'movement') stage.innerHTML = renderMovementView();
+    else if (ui.view === 'lesson') stage.innerHTML = window.AppLessons.render();
     bindStageEvents();
   }
 
