@@ -1359,11 +1359,6 @@
           !isFinished && curr
             ? `
             <p class="quiz-prompt">🧺 <u>${esc(curr.card.word)}</u> thuộc nhóm nào? Con chạm vào đúng giỏ nhé!</p>
-            ${
-              ui.quizAnswerBanner
-                ? `<div class="quiz-correct-banner">🎉 ${esc(ui.quizAnswerBanner)} <span class="repeat-cue">🗣️ Con nhắc lại theo cô nhé!</span></div>`
-                : ''
-            }
             <div class="sort-item-stage">
               <button type="button" class="sort-active-card" data-action="sort-speak-card" title="Chạm để nghe tên vật">
                 <div class="sort-active-photo">${Art.renderArt(curr.card)}</div>
@@ -1473,16 +1468,12 @@
           : '';
 
       const colsClass = ui.quizMode === 'find' ? `opts-${ui.quizChoiceCount}` : 'opts-4';
-      const bannerHTML = ui.quizAnswerBanner
-        ? `<div class="quiz-correct-banner">🎉 ${esc(ui.quizAnswerBanner)} <span class="repeat-cue">🗣️ Con nhắc lại theo cô nhé!</span></div>`
-        : '';
       arenaHTML = `
         ${anchorHTML}
         <p class="quiz-prompt">
           ${ui.quizPromptHtml}
           ${ui.quizDeckProgress ? `<span class="deck-count-pill">${esc(ui.quizDeckProgress)}</span>` : ''}
         </p>
-        ${bannerHTML}
 
         <div class="quiz-options ${colsClass}">
           ${ui.quizOptions
@@ -2588,8 +2579,8 @@
           const speakText = ui.quizCorrectSpeak || `Đúng rồi! Đây là ${ui.quizTarget.word}! ${childName()} giỏi quá!`;
           ui.quizLocked = true;
           ui.quizCorrectId = pickedId;
-          ui.quizAnswerBanner = speakText;
           rewardStar('vocab', ui.quizStarLabel || `Tìm đúng hình: ${ui.quizTarget.word}`, 1, false);
+          showToast(`🎉 ${speakText}`);
           renderMain();
           clearTimeout(ui.quizAutoNextTimer);
           clearTimeout(ui.quiz5wAutoTimer);

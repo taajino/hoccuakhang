@@ -801,7 +801,6 @@ button img,
 .quiz5w-card.correct {
   background: var(--c-vocab-bg);
   border-color: var(--c-vocab);
-  transform: scale(1.03);
 }
 
 .quiz5w-card.dimmed {
@@ -1646,8 +1645,7 @@ body.child-locked #btnHome {
 .quiz-card.correct {
   border-color: var(--c-vocab);
   background: var(--c-vocab-bg);
-  box-shadow: 0 0 0 5px rgba(30, 168, 115, 0.24), var(--shadow-soft);
-  transform: scale(1.03);
+  box-shadow: 0 0 0 4px rgba(30, 168, 115, 0.22), var(--shadow-soft);
 }
 
 .quiz-card.correct::after,
