@@ -1059,7 +1059,7 @@
     };
     const base = modeNames[ui.quizMode] || '🎮 Trò chơi';
     if (ui.quizMode === 'riddle') {
-      const gNames = { daily: 'Đồ vật hàng ngày', all: 'Tất cả', animal: 'Con vật & Thiên nhiên', other: 'Phương tiện, Đồ ăn & Cơ thể' };
+      const gNames = { daily: 'Đồ vật hàng ngày', jobs: 'Nghề nghiệp', all: 'Tất cả', animal: 'Con vật & Thiên nhiên', other: 'Phương tiện, Đồ ăn & Cơ thể' };
       return `${base} · ${gNames[ui.riddleGroup] || ''}`;
     }
     if (ui.quizMode === 'sort') {
@@ -1092,7 +1092,20 @@
     ui.peekRewarded = false;
 
     if (ui.quizMode === 'riddle' && Array.isArray(D.riddleQuizzes) && D.riddleQuizzes.length) {
-      const validRiddles = D.riddleQuizzes.filter((r) => byId.has(r.targetId));
+      const jobCards = D.jobs5W.map((j) => ({
+        id: j.id,
+        category: 'jobs',
+        image: getJobImage(j),
+        art: j.art,
+        color: j.color,
+        icon: j.icon,
+        word: j.name,
+      }));
+      const riddleById = new Map(byId);
+      jobCards.forEach((jc) => riddleById.set(jc.id, jc));
+      const nounCards = D.vocabCards.filter((c) => c.category !== 'action' && c.category !== 'emotion');
+
+      const validRiddles = D.riddleQuizzes.filter((r) => riddleById.has(r.targetId));
       const filteredRiddles =
         ui.riddleGroup === 'all'
           ? validRiddles
@@ -1100,15 +1113,15 @@
       const poolRiddles = filteredRiddles.length ? filteredRiddles : validRiddles;
       const drawn = drawFromDeck(`riddle_${ui.riddleGroup}`, poolRiddles, (r) => r.clue);
       const item = drawn.item;
-      const target = byId.get(item.targetId);
+      const target = riddleById.get(item.targetId);
       const distractorPool =
-        ui.riddleGroup === 'daily'
-          ? target.category === 'action'
-            ? D.vocabCards.filter((c) => ['action', 'home'].includes(c.category))
-            : D.vocabCards.filter((c) => ['home', 'clothes', 'toy', 'nature'].includes(c.category))
-          : D.vocabCards;
+        target.category === 'jobs'
+          ? jobCards
+          : ui.riddleGroup === 'daily'
+            ? nounCards.filter((c) => ['home', 'clothes', 'toy', 'nature'].includes(c.category))
+            : nounCards;
       const distractors = pickDistractors(
-        distractorPool.length >= 6 ? distractorPool : D.vocabCards,
+        distractorPool.length >= 6 ? distractorPool : nounCards,
         [target.id, ...(item.avoid || [])],
         3
       );
@@ -1306,10 +1319,12 @@
         </div>`;
     } else if (ui.quizMode === 'riddle') {
       const dailyCnt = D.riddleQuizzes.filter((r) => r.group === 'daily').length;
+      const jobsCnt = D.riddleQuizzes.filter((r) => r.group === 'jobs').length;
       const animalCnt = D.riddleQuizzes.filter((r) => r.group === 'animal').length;
       const otherCnt = D.riddleQuizzes.filter((r) => r.group === 'other').length;
       const rGroups = [
         { id: 'daily', label: `🏠 Đồ vật hàng ngày (${dailyCnt})` },
+        { id: 'jobs', label: `👩‍⚕️ Nghề nghiệp (${jobsCnt})` },
         { id: 'all', label: `🌈 Tất cả (${D.riddleQuizzes.length})` },
         { id: 'animal', label: `🐶 Con vật & Thiên nhiên (${animalCnt})` },
         { id: 'other', label: `🚗 Phương tiện, Đồ ăn & Cơ thể (${otherCnt})` },

@@ -1,235 +1,58 @@
-// Viết lại toàn bộ D.riddleQuizzes: câu ngắn, 1 đáp án rõ, mẫu câu cố định. Chạy: node scripts/rebuild_riddles.js
+// Cập nhật D.riddleQuizzes: chỉ giữ danh từ (bỏ action/emotion) và thêm 20 nghề nghiệp. Chạy: node scripts/rebuild_riddles.js
 const fs = require('fs'), vm = require('vm'), path = require('path');
 const dataPath = path.join(__dirname, '..', 'js', 'data.js');
-const dump = require('./riddles_dump.json'); // group + avoid cũ theo targetId
-const old = Object.fromEntries(dump.map((q) => [q.t, q]));
-const extraAvoid = {
-  v_ban: ['v_banhoc'], v_banhoc: ['v_ban'], v_trau: ['v_bo'], v_ca: ['v_caheo', 'v_vit'],
-  v_oi: ['v_duahau', 'v_tao'], v_aokhoac: ['v_ao'], v_giay: ['v_dep'], v_dep: ['v_giay'],
-};
-// [targetId, câu đố, câu nói khi đúng]
-const R = [
-['v_choi','Quét nhà dùng cái nào?','Quét nhà dùng cái chổi.'],
-['v_noicom','Nấu cơm dùng cái nào?','Nồi cơm điện dùng để nấu cơm.'],
-['v_caichao','Rán trứng dùng cái nào?','Cái chảo dùng để rán trứng.'],
-['v_amnuoc','Đun nước sôi dùng cái nào?','Ấm đun nước làm nước sôi.'],
-['v_binhnuoc','Mang nước đi học dùng cái nào?','Bình nước đựng nước mang đi học.'],
-['v_maygiat','Giặt quần áo dùng máy nào?','Máy giặt giặt quần áo.'],
-['v_dieuhoa','Máy nào gắn tường thổi gió lạnh?','Máy điều hòa làm mát cả phòng.'],
-['v_dienthoai','Gọi điện cho mẹ dùng cái nào?','Điện thoại dùng để gọi điện.'],
-['v_maytinh','Máy nào có bàn phím để gõ chữ?','Máy tính có bàn phím để gõ chữ.'],
-['v_thungrac','Vứt rác bỏ vào đâu?','Rác bỏ vào thùng rác.'],
-['v_kemdanhrang','Bóp lên bàn chải là cái nào?','Kem đánh răng bóp lên bàn chải.'],
-['v_daugoi_dau','Gội đầu dùng chai nào?','Dầu gội dùng để gội đầu.'],
-['v_boncau','Đi vệ sinh ngồi ở đâu?','Đi vệ sinh ngồi ở bồn cầu.'],
-['v_voinuoc','Mở cái nào thì nước chảy ra?','Mở vòi nước thì nước chảy ra.'],
-['v_guong','Soi mặt dùng cái nào?','Cái gương dùng để soi mặt.'],
-['v_banla','Làm quần áo phẳng dùng cái nào?','Bàn là làm quần áo phẳng.'],
-['v_tudungdo','Cất quần áo vào đâu?','Quần áo cất trong tủ quần áo.'],
-['v_giay_an','Cái nào đựng khăn giấy?','Khăn giấy đựng trong hộp.'],
-['v_butchi','Tập viết chữ dùng cái nào?','Bút chì dùng để tập viết.'],
-['v_cuctay','Xóa nét bút chì dùng cái nào?','Cục tẩy xóa nét bút chì.'],
-['v_mubaohiem','Đi xe máy đội cái nào?','Đi xe máy phải đội mũ bảo hiểm.'],
-['v_khautrang','Che mũi và miệng dùng cái nào?','Khẩu trang che mũi và miệng.'],
-['v_onghut','Hút sữa trong hộp dùng cái nào?','Ống hút dùng để hút sữa.'],
-['v_caidua','Gắp thức ăn dùng cái nào?','Gắp thức ăn dùng đôi đũa.'],
-['v_banchai','Đánh răng dùng cái nào?','Đánh răng dùng bàn chải.'],
-['v_thia','Xúc cơm ăn dùng cái nào?','Xúc cơm dùng cái thìa.'],
-['v_bat','Xới cơm vào cái nào?','Cơm xới vào cái bát.'],
-['v_coc','Rót nước uống vào cái nào?','Nước rót vào cái cốc.'],
-['v_khan','Lau mặt cho khô dùng cái nào?','Khăn lau mặt cho khô.'],
-['v_ghe','Ngồi ăn cơm ngồi lên cái nào?','Con ngồi trên cái ghế.'],
-['v_ban','Bát cơm đặt lên cái nào?','Bát cơm đặt trên cái bàn.'],
-['v_giuong','Buổi tối con nằm ngủ ở đâu?','Con nằm ngủ trên giường.'],
-['v_tivi','Xem hoạt hình trên cái nào?','Xem hoạt hình trên ti vi.'],
-['v_o','Cầm cái nào để che mưa?','Cầm cái ô để che mưa.'],
-['v_quat','Cái nào có cánh quay thổi gió?','Cái quạt có cánh quay thổi gió.'],
-['v_tulanh','Sữa và rau cất vào đâu cho mát?','Sữa và rau cất trong tủ lạnh.'],
-['v_den','Trời tối, bật cái nào cho bàn học sáng?','Bật đèn bàn cho sáng.'],
-['v_dongho','Xem giờ dùng cái nào?','Đồng hồ dùng để xem giờ.'],
-['v_chiakhoa','Mở khóa cửa dùng cái nào?','Chìa khóa dùng để mở khóa cửa.'],
-['v_luoc','Chải tóc dùng cái nào?','Chải tóc dùng cái lược.'],
-['v_keo','Cắt giấy dùng cái nào?','Cắt giấy dùng cái kéo.'],
-['v_xaphong','Rửa tay có bọt dùng cái nào?','Rửa tay dùng xà phòng.'],
-['v_goi','Khi ngủ, kê đầu lên cái nào?','Khi ngủ, con kê đầu lên cái gối.'],
-['v_chanbong','Trời lạnh, đắp cái nào cho ấm?','Trời lạnh, con đắp cái chăn.'],
-['v_balo','Đeo sau lưng đi học là cái nào?','Con đeo ba lô đi học.'],
-['v_sach','Xem tranh, đọc truyện dùng cái nào?','Mở quyển sách để đọc truyện.'],
-['v_butmau','Tô màu bức tranh dùng cái nào?','Tô màu dùng bút sáp màu.'],
-['v_giayve','Viết và vẽ vào cái nào?','Con viết và vẽ vào quyển vở.'],
-['v_giay','Đôi nào có dây để buộc?','Giày có dây để buộc.'],
-['v_dep','Đi trong nhà mang đôi nào?','Đi trong nhà con mang dép.'],
-['v_tat','Mang vào chân trước khi đi giày là gì?','Con mang tất vào chân trước khi đi giày.'],
-['v_aokhoac','Trời lạnh, mặc thêm cái nào?','Trời lạnh, con mặc thêm áo khoác.'],
-['v_aomua','Đi mưa mặc cái nào?','Đi mưa con mặc áo mưa.'],
-['v_gangtay','Đeo vào hai tay cho ấm là cái nào?','Găng tay giữ ấm hai bàn tay.'],
-['v_khanquang','Quấn quanh cổ cho ấm là cái nào?','Khăn quàng quấn quanh cổ cho ấm.'],
-['v_mu','Trời nắng, đội cái nào lên đầu?','Trời nắng con đội cái mũ.'],
-['v_kinh','Đeo lên mắt là cái nào?','Kính mắt đeo lên mắt.'],
-['v_caidia','Bày trái cây lên cái nào?','Trái cây bày lên cái đĩa.'],
-['v_caimuoi','Múc canh dùng cái nào?','Múc canh dùng cái muôi.'],
-['v_cairo','Rửa rau, để rau vào cái nào?','Rau để trong cái rổ.'],
-['v_caithot','Thái rau trên cái nào?','Thái rau trên cái thớt.'],
-['v_hopcom','Mang cơm đi học đựng vào đâu?','Cơm đựng trong hộp đựng cơm.'],
-['v_khantam','Tắm xong, lau người bằng cái nào?','Tắm xong lau người bằng khăn tắm.'],
-['v_chauruamat','Buổi sáng rửa mặt ở đâu?','Con rửa mặt ở bồn rửa mặt.'],
-['v_nhietke','Đo xem bé có sốt không dùng cái nào?','Nhiệt kế dùng để đo sốt.'],
-['v_bangcanhan','Bị xước tay, dán cái nào?','Bị xước tay thì dán băng dán.'],
-['v_denpin','Mất điện, cầm cái nào soi sáng?','Mất điện thì cầm đèn pin.'],
-['v_bongden','Cái nào gắn trên trần chiếu sáng phòng?','Bóng đèn chiếu sáng cả phòng.'],
-['v_mocao','Treo áo lên cái nào?','Treo áo lên móc treo áo.'],
-['v_thamlauchan','Lau sạch chân ở cái nào?','Lau chân trên thảm lau chân.'],
-['v_tugiay','Xếp giày dép lên cái nào?','Giày dép xếp lên kệ.'],
-['v_giasach','Xếp sách lên cái nào?','Sách xếp lên kệ sách.'],
-['v_banhoc','Con ngồi học vẽ ở cái nào?','Con ngồi học ở bàn học.'],
-['v_cuaso','Mở cái nào để đón nắng và gió?','Mở cửa sổ để đón nắng và gió.'],
-['v_canhcua','Đẩy cái nào để đi vào phòng?','Đẩy cánh cửa để đi vào phòng.'],
-['v_cauthang','Đi lên tầng hai bước lên cái nào?','Đi lên tầng hai bước lên cầu thang.'],
-['v_hopbut','Cắm bút vào cái nào?','Bút cắm trong hộp đựng bút.'],
-['v_thuocke','Kẻ đường thẳng dùng cái nào?','Kẻ đường thẳng dùng thước kẻ.'],
-['v_binhtuoicay','Tưới hoa dùng cái nào?','Tưới hoa dùng bình tưới cây.'],
-['v_chaucay','Trồng cây trong nhà vào cái nào?','Cây trồng trong chậu cây.'],
-['v_ao','Mặc che phần thân trên là cái nào?','Cái áo mặc ở phần thân trên.'],
-['v_quan','Hai chân xỏ vào cái nào?','Hai chân xỏ vào cái quần.'],
-['v_vay','Cái nào xòe xòe, bạn gái hay mặc?','Cái váy xòe xinh, bạn gái hay mặc.'],
-['v_an','Hình nào bé đang ăn cơm?','Bé đang ăn cơm.'],
-['v_uong','Hình nào bé đang uống nước?','Bé đang uống nước.'],
-['v_ruatay','Hình nào bé đang rửa tay?','Bé đang rửa tay.'],
-['v_danhrang','Hình nào bé đang đánh răng?','Bé đang đánh răng.'],
-['v_ngu','Hình nào bé đang đi ngủ?','Bé đang đi ngủ.'],
-['v_docsach','Hình nào bé đang đọc sách?','Bé đang đọc sách.'],
-['v_ve','Hình nào bé đang vẽ tranh?','Bé đang vẽ tranh.'],
-['v_nan','Hình nào bé đang nặn đất?','Bé đang nặn đất.'],
-['v_chao','Hình nào bé đang vẫy tay chào?','Bé đang vẫy tay chào.'],
-['v_tuoicay','Hình nào bé đang tưới cây?','Bé đang tưới cây.'],
-['v_quetnha','Hình nào bé đang quét nhà?','Bé đang quét nhà.'],
-['v_om','Hình nào là ôm nhau?','Hai người đang ôm nhau.'],
-['v_votay','Hình nào bé đang vỗ tay?','Bé đang vỗ tay.'],
-['v_chay','Hình nào bé đang chạy?','Bé đang chạy.'],
-['v_nhay','Hình nào bé đang nhảy lên?','Bé đang nhảy lên.'],
-['v_boi','Hình nào bé đang bơi?','Bé đang bơi.'],
-['v_cho','Con nào kêu gâu gâu?','Con chó kêu gâu gâu.'],
-['v_meo','Con nào kêu meo meo?','Con mèo kêu meo meo.'],
-['v_ga','Con nào gáy ò ó o?','Con gà trống gáy ò ó o.'],
-['v_vit','Con nào kêu cạp cạp?','Con vịt kêu cạp cạp.'],
-['v_bo','Con nào cho sữa tươi?','Con bò cho sữa tươi.'],
-['v_tho','Con nào tai dài, thích ăn cà rốt?','Con thỏ có tai dài, thích ăn cà rốt.'],
-['v_ca','Con nào có vảy, bơi trong nước?','Con cá có vảy, bơi trong nước.'],
-['v_lon','Con nào kêu ụt ịt?','Con lợn kêu ụt ịt.'],
-['v_trau','Con nào kéo cày ở ruộng?','Con trâu kéo cày ở ruộng.'],
-['v_ngua','Con nào người ta cưỡi để đi?','Người ta cưỡi con ngựa để đi.'],
-['v_cuu','Con nào lông trắng xốp như bông?','Con cừu có lông trắng xốp.'],
-['v_khi','Con nào hay trèo cây, thích ăn chuối?','Con khỉ hay trèo cây, thích ăn chuối.'],
-['v_sutu','Con nào có bờm, gầm ao ao?','Con sư tử có bờm, gầm ao ao.'],
-['v_ho','Con nào lông vằn vện màu cam?','Con hổ có lông vằn vện.'],
-['v_voi','Con nào có cái vòi dài?','Con voi có cái vòi dài.'],
-['v_huoucaoco','Con nào có cái cổ rất dài?','Hươu cao cổ có cái cổ rất dài.'],
-['v_gautruc','Con nào lông đen trắng, ăn lá tre?','Gấu trúc lông đen trắng, ăn lá tre.'],
-['v_chim','Con nào có cánh, hót líu lo?','Con chim có cánh, hót líu lo.'],
-['v_buom','Con nào cánh nhiều màu, bay quanh hoa?','Con bướm có cánh nhiều màu.'],
-['v_ong','Con nào bay đi hút mật hoa?','Con ong bay đi hút mật hoa.'],
-['v_rua','Con nào có mai cứng trên lưng?','Con rùa có mai cứng trên lưng.'],
-['v_ech','Con nào nhảy bên hồ, kêu ộp ộp?','Con ếch nhảy bên hồ, kêu ộp ộp.'],
-['v_caheo','Con nào nhảy trên biển, rất thông minh?','Cá heo nhảy trên biển, rất thông minh.'],
-['v_mattroi','Cái nào chiếu sáng ban ngày?','Mặt trời chiếu sáng ban ngày.'],
-['v_mattrang','Cái nào sáng trên trời ban đêm?','Mặt trăng sáng trên trời ban đêm.'],
-['v_dam_may','Cái nào trắng xốp, trôi trên trời?','Đám mây trắng xốp trôi trên trời.'],
-['v_conmua','Nước rơi từ trên trời xuống là gì?','Nước rơi từ trên trời xuống là cơn mưa.'],
-['v_cauvong','Cái nào có bảy màu sau cơn mưa?','Cầu vồng có bảy màu.'],
-['v_cayxanh','Cái nào to, nhiều lá, che bóng mát?','Cây xanh to, nhiều lá, che bóng mát.'],
-['v_bonghoa','Cái nào có cánh hoa, tỏa hương thơm?','Bông hoa có cánh hoa, tỏa hương thơm.'],
-['v_chiecla','Cái nào xanh xanh, mọc trên cành cây?','Chiếc lá xanh mọc trên cành cây.'],
-['v_bien','Chỗ nào có cát vàng và sóng biển?','Bãi biển có cát vàng và sóng biển.'],
-['v_ngonnui','Cái nào rất cao, cao hơn cả đồi?','Ngọn núi rất cao.'],
-['v_duahau','Quả nào vỏ xanh, ruột đỏ mát lạnh?','Quả dưa hấu vỏ xanh, ruột đỏ.'],
-['v_chuoi','Quả nào vỏ vàng, khỉ thích ăn?','Quả chuối vỏ vàng, khỉ thích ăn.'],
-['v_carot','Củ nào màu cam, thỏ thích gặm?','Củ cà rốt màu cam, thỏ thích gặm.'],
-['v_thanhlong','Quả nào vỏ hồng, ruột chấm đen nhỏ?','Quả thanh long vỏ hồng, ruột chấm đen.'],
-['v_nho','Quả nào mọc thành chùm, tròn nhỏ?','Chùm nho gồm nhiều quả tròn nhỏ.'],
-['v_banhkem','Sinh nhật thổi nến trên cái nào?','Sinh nhật thổi nến trên bánh sinh nhật.'],
-['v_sua','Cái nào có sữa trắng cho bé uống?','Hộp sữa có sữa trắng cho bé uống.'],
-['v_nuoc','Khát nước thì uống cái nào?','Khát nước thì uống cốc nước.'],
-['v_com','Món nào trắng dẻo, ăn mỗi ngày?','Bát cơm trắng dẻo, ăn mỗi ngày.'],
-['v_tao','Quả nào vỏ đỏ, ăn giòn ngọt?','Quả táo vỏ đỏ, ăn giòn ngọt.'],
-['v_cam','Quả nào màu cam, vắt lấy nước uống?','Quả cam vắt lấy nước uống.'],
-['v_trung','Cái nào do gà mái đẻ ra?','Gà mái đẻ ra quả trứng.'],
-['v_banhmi','Bánh nào vỏ giòn, ăn bữa sáng?','Bánh mì vỏ giòn, ăn bữa sáng.'],
-['v_xoai','Quả nào vàng, ngọt, thơm lừng?','Quả xoài chín vàng, ngọt, thơm.'],
-['v_dau','Quả nào nhỏ, đỏ, có lá xanh trên đầu?','Quả dâu tây nhỏ, đỏ, có lá xanh.'],
-['v_dua','Quả nào vàng, có lá nhọn trên đầu?','Quả dứa vàng, có lá nhọn trên đầu.'],
-['v_oi','Quả nào vỏ xanh, ăn giòn?','Quả ổi vỏ xanh, ăn giòn.'],
-['v_cachua','Quả nào đỏ tròn, nấu canh chua?','Quả cà chua đỏ tròn, nấu canh chua.'],
-['v_bapngo','Cái nào nhiều hạt vàng, luộc ăn?','Bắp ngô nhiều hạt vàng, luộc ăn.'],
-['v_khoaitay','Củ nào chiên thành khoai chiên?','Củ khoai tây chiên thành khoai chiên.'],
-['v_bongcai','Rau nào xanh, giống cái cây nhỏ?','Bông cải xanh giống cái cây nhỏ.'],
-['v_pho','Món nào nước nóng, có sợi bánh trắng?','Bát phở có nước nóng, sợi bánh trắng.'],
-['v_banhbao','Bánh nào trắng tròn, hấp lên ăn?','Bánh bao trắng tròn, hấp lên ăn.'],
-['v_suachua','Món nào trắng mịn, xúc thìa ăn mát?','Sữa chua trắng mịn, ăn mát.'],
-['v_cuuhoa','Xe nào màu đỏ, đi dập lửa?','Xe cứu hỏa màu đỏ, đi dập lửa.'],
-['v_cuuthuong','Xe nào chở người bệnh đến bệnh viện?','Xe cứu thương chở người bệnh đến bệnh viện.'],
-['v_maybay','Cái nào có hai cánh, bay trên trời?','Máy bay có hai cánh, bay trên trời.'],
-['v_xemuc','Xe nào có gầu to để múc đất?','Xe máy xúc có gầu to để múc đất.'],
-['v_xebuyt','Xe nào to, chở nhiều hành khách?','Xe buýt to, chở nhiều hành khách.'],
-['v_xedap','Xe nào hai bánh, con đạp bằng chân?','Xe đạp có hai bánh, đạp bằng chân.'],
-['v_tauhoa','Tàu nào chạy trên đường ray?','Tàu hỏa chạy trên đường ray.'],
-['v_thuyen','Cái nào có cánh buồm, đi trên biển?','Thuyền buồm có cánh buồm, đi trên biển.'],
-['v_oto','Xe nào bốn bánh, chở cả nhà đi chơi?','Xe ô tô có bốn bánh, chở cả nhà.'],
-['v_xemay','Xe nào hai bánh, chạy bằng máy?','Xe máy có hai bánh, chạy bằng máy.'],
-['v_xetai','Xe nào có thùng to chở hàng?','Xe tải có thùng to chở hàng.'],
-['v_xecanhsat','Xe nào của chú cảnh sát?','Đây là xe cảnh sát.'],
-['v_tructhang','Máy bay nào có cánh quạt trên nóc?','Máy bay trực thăng có cánh quạt trên nóc.'],
-['v_tauthuy','Tàu nào rất to, chạy ngoài biển?','Tàu thủy rất to, chạy ngoài biển.'],
-['v_taxi','Xe nào màu vàng, chở khách đi chơi?','Xe taxi màu vàng, chở khách đi chơi.'],
-['v_xichlo','Xe nào ba bánh, đạp chậm ngắm phố?','Xe xích lô có ba bánh, đạp chậm.'],
-['v_mat','Con nhìn bằng cái gì?','Con nhìn bằng đôi mắt.'],
-['v_tai','Con nghe bằng cái gì?','Con nghe bằng đôi tai.'],
-['v_mui','Con ngửi bằng cái gì?','Con ngửi bằng cái mũi.'],
-['v_mieng','Con ăn và nói bằng cái gì?','Con ăn và nói bằng cái miệng.'],
-['v_tay','Con cầm thìa bằng cái gì?','Con cầm thìa bằng bàn tay.'],
-['v_chan','Con đi và chạy bằng cái gì?','Con đi và chạy bằng bàn chân.'],
-['v_rang','Con nhai cơm bằng cái gì?','Con nhai cơm bằng hàm răng.'],
-['v_toc','Mẹ chải cái gì trên đầu con?','Mẹ chải mái tóc cho con.'],
-['v_daugoi','Chỗ nào ở giữa chân để gập lại?','Đầu gối giúp con gập chân.'],
-['v_bung','Ăn no thì cái nào căng tròn?','Ăn no thì cái bụng căng tròn.'],
-['v_quabong','Đồ chơi nào tròn, con đá được?','Quả bóng tròn, con đá được.'],
-['v_xephinh','Đồ chơi nào lắp thành ngôi nhà?','Đồ chơi xếp hình lắp được ngôi nhà.'],
-['v_gaubong','Đồ chơi nào mềm, con ôm đi ngủ?','Gấu bông mềm, con ôm đi ngủ.'],
-['v_xedochoi','Xe nhỏ nào con đẩy chơi dưới sàn?','Xe đồ chơi con đẩy chơi dưới sàn.'],
-['v_bongbay','Cái nào nhiều màu, nhẹ bay lên cao?','Quả bóng bay nhiều màu, bay lên cao.'],
-['v_cau_truot','Chỗ nào leo lên rồi trượt xuống?','Cầu trượt để leo lên rồi trượt xuống.'],
-['v_xichdu','Cái nào ngồi vào để đung đưa?','Xích đu để ngồi đung đưa.'],
-['v_danpiano','Đồ chơi nào có phím, ấn kêu tinh tinh?','Đàn đồ chơi có phím, ấn kêu tinh tinh.'],
-['v_trong','Cái nào gõ vào kêu tùng tùng?','Cái trống gõ vào kêu tùng tùng.'],
-['v_vui','Hình nào bé đang vui?','Bé đang vui vẻ.'],
-['v_buon','Hình nào bé đang buồn?','Bé đang buồn.'],
-['v_buc','Hình nào bé đang bực mình?','Bé đang bực mình.'],
-['v_met','Hình nào bé đang mệt?','Bé đang mệt.'],
-['v_so','Hình nào bé đang sợ?','Bé đang sợ.'],
-['v_ngacnhien','Hình nào bé đang ngạc nhiên?','Bé đang ngạc nhiên.'],
-['v_ngai','Hình nào bé đang ngại?','Bé đang ngại ngùng.'],
-['v_tuhao','Hình nào bé đang tự hào?','Bé đang tự hào.'],
-['v_binhtinh','Hình nào bé đang bình tĩnh?','Bé đang bình tĩnh.'],
-['v_yeuthuong','Hình nào có yêu thương?','Đây là yêu thương.'],
+const src = fs.readFileSync(dataPath, 'utf8');
+const sb = { window: {} };
+vm.runInNewContext(src, sb);
+const D = sb.window.AppData;
+const vocabById = new Map(D.vocabCards.map((c) => [c.id, c]));
+
+// Bỏ hoàn toàn động từ (action) và cảm xúc (emotion), giữ lại danh từ
+const nounRiddles = D.riddleQuizzes.filter((r) => {
+  const c = vocabById.get(r.targetId);
+  return c && c.category !== 'action' && c.category !== 'emotion';
+});
+
+const JOBS = [
+  ['job_bac_si', 'Ai khám bệnh và kê thuốc chữa bệnh?', 'Bác sĩ khám bệnh và kê thuốc.', ['job_y_ta', 'job_nha_si', 'job_thu_y']],
+  ['job_co_giao', 'Ai dạy con hát và đọc truyện ở lớp?', 'Cô giáo mầm non dạy con hát và đọc truyện.', []],
+  ['job_cuu_hoa', 'Ai phun nước dập tắt lửa cứu người?', 'Chú lính cứu hỏa dập tắt lửa.', []],
+  ['job_canh_sat', 'Ai thổi còi chỉ đường ngoài ngã tư?', 'Chú cảnh sát giao thông chỉ đường.', []],
+  ['job_dau_bep', 'Ai nấu cơm, canh ngon trong nhà bếp?', 'Chú đầu bếp nấu nhiều món ăn ngon.', ['job_lam_banh']],
+  ['job_nong_dan', 'Ai trồng lúa, trồng rau ngoài cánh đồng?', 'Bác nông dân trồng lúa và rau sạch.', []],
+  ['job_lai_xe', 'Ai lái xe buýt chở nhiều hành khách?', 'Chú lái xe buýt chở mọi người đi chơi.', ['job_phi_cong', 'job_giao_hang']],
+  ['job_tho_xay', 'Ai xếp gạch xây nên những ngôi nhà?', 'Chú thợ xây xây nhà cửa đẹp.', []],
+  ['job_cat_toc', 'Ai dùng kéo cắt tóc gọn gàng?', 'Cô thợ cắt tóc cắt tóc gọn gàng.', []],
+  ['job_giao_hang', 'Ai chở hộp đồ giao đến tận cửa nhà?', 'Chú giao hàng mang đồ đến tận nhà.', ['job_lai_xe']],
+  ['job_ban_hang', 'Ai tính tiền và bán đồ trong siêu thị?', 'Cô bán hàng tính tiền ở siêu thị.', []],
+  ['job_lao_cong', 'Ai quét rác giữ đường phố sạch sẽ?', 'Cô lao công giữ đường phố sạch đẹp.', []],
+  ['job_bao_ve', 'Ai trông xe và gác ở cổng trường?', 'Chú bảo vệ giữ an toàn cổng trường.', []],
+  ['job_nha_si', 'Ai khám và chữa sâu răng cho con?', 'Bác sĩ nha khoa khám và chữa răng.', ['job_bac_si', 'job_y_ta', 'job_thu_y']],
+  ['job_y_ta', 'Ai đo nhiệt độ và dán băng vết thương?', 'Cô y tá chăm sóc vết thương cho bé.', ['job_bac_si', 'job_nha_si', 'job_thu_y']],
+  ['job_sua_xe', 'Ai bơm lốp và sửa xe bị hỏng?', 'Chú thợ sửa xe sửa xe bị hỏng.', []],
+  ['job_tho_may', 'Ai cắt vải và may quần áo đẹp?', 'Cô thợ may may quần áo đẹp.', []],
+  ['job_phi_cong', 'Ai lái máy bay bay cao trên trời?', 'Chú phi công lái máy bay.', ['job_lai_xe']],
+  ['job_thu_y', 'Ai khám bệnh cho các bạn chó mèo?', 'Bác sĩ thú y khám bệnh cho thú cưng.', ['job_bac_si', 'job_nha_si', 'job_y_ta']],
+  ['job_lam_banh', 'Ai nhào bột nướng bánh mì và bánh kem?', 'Chú thợ làm bánh nướng bánh thơm ngon.', ['job_dau_bep']],
 ];
-if (R.length !== 201) throw new Error('count ' + R.length);
-const seen = new Set();
-R.forEach(([id, c, f]) => {
-  if (!old[id]) throw new Error('unknown ' + id);
-  if (seen.has(id)) throw new Error('dup ' + id); seen.add(id);
-  if (c.split(/\s+/).length > 10) throw new Error('long ' + c);
+
+const jobById = new Set(D.jobs5W.map((j) => j.id));
+const jobRiddles = JOBS.map(([id, clue, explainBody, avoid]) => {
+  if (!jobById.has(id)) throw new Error('unknown job ' + id);
+  return { group: 'jobs', targetId: id, avoid, clue, explain: 'Đúng rồi! ' + explainBody };
 });
-const q = (s) => "'" + s.replace(/'/g, "\\'") + "'";
-const lines = R.map(([id, c, f]) => {
-  const o = old[id];
-  const av = [...new Set([...(o.a || []), ...(extraAvoid[id] || [])])];
-  return `    { group: '${o.g}', targetId: '${id}', avoid: [${av.map(q).join(', ')}], clue: ${q(c)}, explain: ${q('Đúng rồi! ' + f)} },`;
-});
-let src = fs.readFileSync(dataPath, 'utf8');
+
+const all = [...nounRiddles, ...jobRiddles];
+const q = (s) => "'" + String(s).replace(/'/g, "\\'") + "'";
+const lines = all.map(
+  (r) => `    { group: '${r.group}', targetId: '${r.targetId}', avoid: [${(r.avoid || []).map(q).join(', ')}], clue: ${q(r.clue)}, explain: ${q(r.explain)} },`
+);
+
 const L = src.split(/\r?\n/);
 const s = L.findIndex((l) => /^\s*riddleQuizzes: \[/.test(l));
 const e = L.findIndex((l, i) => i > s && /^\s*\],/.test(l));
 if (s < 0 || e < 0) throw new Error('block not found');
 const eol = src.includes('\r\n') ? '\r\n' : '\n';
-const out = [...L.slice(0, s + 1), '    // 201 câu, mẫu cố định: "Làm X dùng cái nào?" / "Con nào ...?" / "Hình nào bé đang ...?"', ...lines, ...L.slice(e)];
-fs.writeFileSync(dataPath, out.join(eol));
-console.log('rewrote', R.length, 'riddles, lines', s + 1, '-', e + 1);
+const header = `    // ${all.length} câu đố (100% danh từ: ${nounRiddles.length} đồ vật/con vật/phương tiện + ${jobRiddles.length} nghề nghiệp, đã bỏ động từ)`;
+fs.writeFileSync(dataPath, [...L.slice(0, s + 1), header, ...lines, ...L.slice(e)].join(eol));
+console.log('rebuilt', all.length, 'riddles (nouns:', nounRiddles.length, '+ jobs:', jobRiddles.length + ')');
