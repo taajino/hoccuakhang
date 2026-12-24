@@ -143,7 +143,7 @@
     } else {
       nextDiaries.unshift(entry);
     }
-    const nextState = { ...state, diaries: nextDiaries.slice(0, 30) };
+    const nextState = { ...state, diaries: nextDiaries };
     if (!saveState(nextState)) return false;
     state = nextState;
     return true;
@@ -165,6 +165,10 @@
 
   function importJSON(jsonText) {
     const parsed = JSON.parse(jsonText);
+    // Thiếu phần nào thì deepMerge điền rỗng, tức là xoá dữ liệu đang có: chỉ nhận đúng file sao lưu.
+    if (!parsed || !parsed.settings || !['logs', 'customCards', 'diaries'].every((k) => Array.isArray(parsed[k]))) {
+      throw new Error('Không phải file sao lưu của trang này');
+    }
     const nextState = deepMerge(DEFAULT_STATE, parsed);
     if (!saveState(nextState)) return false;
     state = nextState;
